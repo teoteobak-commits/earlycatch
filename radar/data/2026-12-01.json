@@ -1,0 +1,1490 @@
+{
+ "collectedAt": "2026-12-01T23:13:22.363714+00:00",
+ "items": [
+  {
+   "source": "위키백과 조회수",
+   "kind": "관심",
+   "url": "",
+   "title": "Mike Love",
+   "when": "2026-11-29",
+   "views": 428230
+  },
+  {
+   "source": "위키백과 조회수",
+   "kind": "관심",
+   "url": "",
+   "title": "Survivor Series: WarGames (2026)",
+   "when": "2026-11-29",
+   "views": 385037
+  },
+  {
+   "source": "위키백과 조회수",
+   "kind": "관심",
+   "url": "",
+   "title": "2026 Spanish general election",
+   "when": "2026-11-29",
+   "views": 275039
+  },
+  {
+   "source": "위키백과 조회수",
+   "kind": "관심",
+   "url": "",
+   "title": "Ramayana: Part 1",
+   "when": "2026-11-29",
+   "views": 268932
+  },
+  {
+   "source": "위키백과 조회수",
+   "kind": "관심",
+   "url": "",
+   "title": ".xxx",
+   "when": "2026-11-29",
+   "views": 257864
+  },
+  {
+   "source": "위키백과 조회수",
+   "kind": "관심",
+   "url": "",
+   "title": "The Beach Boys",
+   "when": "2026-11-29",
+   "views": 216312
+  },
+  {
+   "source": "위키백과 조회수",
+   "kind": "관심",
+   "url": "",
+   "title": "List of highest-grossing Indian films",
+   "when": "2026-11-29",
+   "views": 169919
+  },
+  {
+   "source": "위키백과 조회수",
+   "kind": "관심",
+   "url": "",
+   "title": "Archaic smile",
+   "when": "2026-11-29",
+   "views": 169086
+  },
+  {
+   "source": "위키백과 조회수",
+   "kind": "관심",
+   "url": "",
+   "title": "Elizabeth Holmes",
+   "when": "2026-11-29",
+   "views": 146000
+  },
+  {
+   "source": "위키백과 조회수",
+   "kind": "관심",
+   "url": "",
+   "title": "Al Jardine",
+   "when": "2026-11-29",
+   "views": 141007
+  },
+  {
+   "source": "위키백과 조회수",
+   "kind": "관심",
+   "url": "",
+   "title": "Bronson Reed",
+   "when": "2026-11-29",
+   "views": 133186
+  },
+  {
+   "source": "위키백과 조회수",
+   "kind": "관심",
+   "url": "",
+   "title": "Deaths in 2026",
+   "when": "2026-11-29",
+   "views": 132925
+  },
+  {
+   "source": "위키백과 조회수",
+   "kind": "관심",
+   "url": "",
+   "title": "Brian Wilson",
+   "when": "2026-11-29",
+   "views": 130253
+  },
+  {
+   "source": "위키백과 조회수",
+   "kind": "관심",
+   "url": "",
+   "title": "Dennis Wilson",
+   "when": "2026-11-29",
+   "views": 117092
+  },
+  {
+   "source": "위키백과 조회수",
+   "kind": "관심",
+   "url": "",
+   "title": "You Can See Everything",
+   "when": "2026-11-29",
+   "views": 116477
+  },
+  {
+   "source": "위키백과 조회수",
+   "kind": "관심",
+   "url": "",
+   "title": "The Hunger Games: Sunrise on the Reaping",
+   "when": "2026-11-29",
+   "views": 116418
+  },
+  {
+   "source": "위키백과 조회수",
+   "kind": "관심",
+   "url": "",
+   "title": "Ansel Adams",
+   "when": "2026-11-29",
+   "views": 114240
+  },
+  {
+   "source": "위키백과 조회수",
+   "kind": "관심",
+   "url": "",
+   "title": "Carl Wilson",
+   "when": "2026-11-29",
+   "views": 97576
+  },
+  {
+   "source": "위키백과 조회수",
+   "kind": "관심",
+   "url": "",
+   "title": "Grand Theft Auto VI",
+   "when": "2026-11-29",
+   "views": 95496
+  },
+  {
+   "source": "위키백과 조회수",
+   "kind": "관심",
+   "url": "",
+   "title": "2026 Victorian state election",
+   "when": "2026-11-29",
+   "views": 82665
+  },
+  {
+   "source": "해커뉴스",
+   "kind": "기술",
+   "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+   "url": "https://www.aboutamazon.com/amazon-ergo",
+   "when": "2026-12-01",
+   "score": 744
+  },
+  {
+   "source": "해커뉴스",
+   "kind": "기술",
+   "title": "Cryptopocalypse",
+   "url": "https://www.argmin.net/p/cryptopocalypse",
+   "when": "2026-12-01",
+   "score": 420
+  },
+  {
+   "source": "해커뉴스",
+   "kind": "기술",
+   "title": "Michael Caine has died",
+   "url": "https://deadline.com/2026/12/michael-caine-dead-2-1237237066/",
+   "when": "2026-12-01",
+   "score": 402
+  },
+  {
+   "source": "해커뉴스",
+   "kind": "기술",
+   "title": "Goals don't work. Rely on your values",
+   "url": "https://adam.ci/train/goals-do-not-work/",
+   "when": "2026-12-01",
+   "score": 385
+  },
+  {
+   "source": "해커뉴스",
+   "kind": "기술",
+   "title": "Ty 1.0: Fast Python type checker and language server",
+   "url": "https://astral.sh/blog/ty-1.0",
+   "when": "2026-12-01",
+   "score": 355
+  },
+  {
+   "source": "해커뉴스",
+   "kind": "기술",
+   "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+   "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+   "when": "2026-12-01",
+   "score": 304
+  },
+  {
+   "source": "해커뉴스",
+   "kind": "기술",
+   "title": "Advent of Code 2026",
+   "url": "https://adventofcode.com/",
+   "when": "2026-11-30",
+   "score": 282
+  },
+  {
+   "source": "해커뉴스",
+   "kind": "기술",
+   "title": "Micromorts – visualizing your chances of dying doing everyday activities",
+   "url": "https://hugo0.com/micromorts",
+   "when": "2026-12-01",
+   "score": 281
+  },
+  {
+   "source": "해커뉴스",
+   "kind": "기술",
+   "title": "Cause of FAA systems failure that grounded flights identified, L3Harris says",
+   "url": "https://www.local3news.com/regional-national/cause-of-faa-systems-failure-that-grounded-flights-nationwide-identified-contractor-says/article_194bc6e5-67cd-57e0-9cf9-ee66f381e067.html",
+   "when": "2026-12-01",
+   "score": 182
+  },
+  {
+   "source": "해커뉴스",
+   "kind": "기술",
+   "title": "ATProto's private data protocol is now in beta",
+   "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+   "when": "2026-12-01",
+   "score": 163
+  },
+  {
+   "source": "해커뉴스",
+   "kind": "기술",
+   "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+   "when": "2026-12-01",
+   "score": 156
+  },
+  {
+   "source": "해커뉴스",
+   "kind": "기술",
+   "title": "Roald Dahl's contribution to neurosurgery: the Wade-Dahl-Till shunt",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3029661/",
+   "when": "2026-11-28",
+   "score": 146
+  },
+  {
+   "source": "해커뉴스",
+   "kind": "기술",
+   "title": "GTA 6 and the weaponization of copyright",
+   "url": "https://blog.dera.page/posts/gta-6-weaponization-of-copyright/",
+   "when": "2026-12-01",
+   "score": 115
+  },
+  {
+   "source": "해커뉴스",
+   "kind": "기술",
+   "title": "Amazon S3 now supports reading parts of multipart uploads in progress",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-supports-reading-parts-multipart-uploads/",
+   "when": "2026-11-30",
+   "score": 101
+  },
+  {
+   "source": "해커뉴스",
+   "kind": "기술",
+   "title": "TCP/IP over the air with LinHT",
+   "url": "https://m17project.org/2026/11/27/tcp-ip-over-the-air-with-linht/",
+   "when": "2026-11-29",
+   "score": 94
+  },
+  {
+   "source": "구글트렌드 미국",
+   "kind": "검색",
+   "title": "red dead redemption 2",
+   "url": "",
+   "when": "",
+   "traffic": "1000+"
+  },
+  {
+   "source": "구글트렌드 미국",
+   "kind": "검색",
+   "title": "pete fairbanks",
+   "url": "",
+   "when": "",
+   "traffic": "500+"
+  },
+  {
+   "source": "구글트렌드 미국",
+   "kind": "검색",
+   "title": "power",
+   "url": "",
+   "when": "",
+   "traffic": "20000+"
+  },
+  {
+   "source": "구글트렌드 미국",
+   "kind": "검색",
+   "title": "bucaramanga - deportivo cali",
+   "url": "",
+   "when": "",
+   "traffic": "500+"
+  },
+  {
+   "source": "구글트렌드 미국",
+   "kind": "검색",
+   "title": "lee trevino",
+   "url": "",
+   "when": "",
+   "traffic": "200+"
+  },
+  {
+   "source": "구글트렌드 미국",
+   "kind": "검색",
+   "title": "servicio geológico colombiano",
+   "url": "",
+   "when": "",
+   "traffic": "200+"
+  },
+  {
+   "source": "구글트렌드 미국",
+   "kind": "검색",
+   "title": "drew lock",
+   "url": "",
+   "when": "",
+   "traffic": "2000+"
+  },
+  {
+   "source": "구글트렌드 미국",
+   "kind": "검색",
+   "title": "victor robles",
+   "url": "",
+   "when": "",
+   "traffic": "1000+"
+  },
+  {
+   "source": "구글트렌드 미국",
+   "kind": "검색",
+   "title": "patrice bergeron",
+   "url": "",
+   "when": "",
+   "traffic": "200+"
+  },
+  {
+   "source": "구글트렌드 미국",
+   "kind": "검색",
+   "title": "dwts holiday special",
+   "url": "",
+   "when": "",
+   "traffic": "200+"
+  },
+  {
+   "source": "구글트렌드 한국",
+   "kind": "검색",
+   "title": "주차",
+   "url": "",
+   "when": "",
+   "traffic": "500+"
+  },
+  {
+   "source": "구글트렌드 한국",
+   "kind": "검색",
+   "title": "담보 대출",
+   "url": "",
+   "when": "",
+   "traffic": "200+"
+  },
+  {
+   "source": "구글트렌드 한국",
+   "kind": "검색",
+   "title": "당진시",
+   "url": "",
+   "when": "",
+   "traffic": "100+"
+  },
+  {
+   "source": "구글트렌드 한국",
+   "kind": "검색",
+   "title": "고양시",
+   "url": "",
+   "when": "",
+   "traffic": "100+"
+  },
+  {
+   "source": "구글트렌드 한국",
+   "kind": "검색",
+   "title": "교도관",
+   "url": "",
+   "when": "",
+   "traffic": "200+"
+  },
+  {
+   "source": "구글트렌드 한국",
+   "kind": "검색",
+   "title": "bayern vs hertha",
+   "url": "",
+   "when": "",
+   "traffic": "200+"
+  },
+  {
+   "source": "구글트렌드 한국",
+   "kind": "검색",
+   "title": "인공지능",
+   "url": "",
+   "when": "",
+   "traffic": "2000+"
+  },
+  {
+   "source": "구글트렌드 한국",
+   "kind": "검색",
+   "title": "에코프로",
+   "url": "",
+   "when": "",
+   "traffic": "200+"
+  },
+  {
+   "source": "구글트렌드 한국",
+   "kind": "검색",
+   "title": "광주시",
+   "url": "",
+   "when": "",
+   "traffic": "100+"
+  },
+  {
+   "source": "구글트렌드 한국",
+   "kind": "검색",
+   "title": "구리",
+   "url": "",
+   "when": "",
+   "traffic": "100+"
+  },
+  {
+   "source": "구글트렌드 영국",
+   "kind": "검색",
+   "title": "theft",
+   "url": "",
+   "when": "",
+   "traffic": "2000+"
+  },
+  {
+   "source": "구글트렌드 영국",
+   "kind": "검색",
+   "title": "im a celeb",
+   "url": "",
+   "when": "",
+   "traffic": "10000+"
+  },
+  {
+   "source": "구글트렌드 영국",
+   "kind": "검색",
+   "title": "twtd",
+   "url": "",
+   "when": "",
+   "traffic": "200+"
+  },
+  {
+   "source": "구글트렌드 영국",
+   "kind": "검색",
+   "title": "vicky flind",
+   "url": "",
+   "when": "",
+   "traffic": "100+"
+  },
+  {
+   "source": "구글트렌드 영국",
+   "kind": "검색",
+   "title": "taron egerton",
+   "url": "",
+   "when": "",
+   "traffic": "100+"
+  },
+  {
+   "source": "구글트렌드 영국",
+   "kind": "검색",
+   "title": "fc cartagena vs elche",
+   "url": "",
+   "when": "",
+   "traffic": "100+"
+  },
+  {
+   "source": "구글트렌드 영국",
+   "kind": "검색",
+   "title": "fin smith",
+   "url": "",
+   "when": "",
+   "traffic": "500+"
+  },
+  {
+   "source": "구글트렌드 영국",
+   "kind": "검색",
+   "title": "vicky pattison",
+   "url": "",
+   "when": "",
+   "traffic": "200+"
+  },
+  {
+   "source": "구글트렌드 영국",
+   "kind": "검색",
+   "title": "aleksandar pavlović",
+   "url": "",
+   "when": "",
+   "traffic": "200+"
+  },
+  {
+   "source": "구글트렌드 영국",
+   "kind": "검색",
+   "title": "europa vs rayo",
+   "url": "",
+   "when": "",
+   "traffic": "100+"
+  },
+  {
+   "source": "구글트렌드 일본",
+   "kind": "검색",
+   "title": "リュウジ",
+   "url": "",
+   "when": "",
+   "traffic": "200+"
+  },
+  {
+   "source": "구글트렌드 일본",
+   "kind": "검색",
+   "title": "嵯峨とうふ稲",
+   "url": "",
+   "when": "",
+   "traffic": "100+"
+  },
+  {
+   "source": "구글트렌드 일본",
+   "kind": "검색",
+   "title": "伊藤敦樹",
+   "url": "",
+   "when": "",
+   "traffic": "100+"
+  },
+  {
+   "source": "구글트렌드 일본",
+   "kind": "검색",
+   "title": "下村彩里",
+   "url": "",
+   "when": "",
+   "traffic": "200+"
+  },
+  {
+   "source": "구글트렌드 일본",
+   "kind": "검색",
+   "title": "ラグビーウェールズ代表",
+   "url": "",
+   "when": "",
+   "traffic": "100+"
+  },
+  {
+   "source": "구글트렌드 일본",
+   "kind": "검색",
+   "title": "アベンジャーズ",
+   "url": "",
+   "when": "",
+   "traffic": "200+"
+  },
+  {
+   "source": "구글트렌드 일본",
+   "kind": "검색",
+   "title": "日本女子プロゴルフ協会",
+   "url": "",
+   "when": "",
+   "traffic": "1000+"
+  },
+  {
+   "source": "구글트렌드 일본",
+   "kind": "검색",
+   "title": "中学受験",
+   "url": "",
+   "when": "",
+   "traffic": "200+"
+  },
+  {
+   "source": "구글트렌드 일본",
+   "kind": "검색",
+   "title": "フィラデルフィア半導体株指数",
+   "url": "",
+   "when": "",
+   "traffic": "500+"
+  },
+  {
+   "source": "구글트렌드 일본",
+   "kind": "검색",
+   "title": "データセンター",
+   "url": "",
+   "when": "",
+   "traffic": "500+"
+  },
+  {
+   "source": "구글뉴스 한국",
+   "kind": "뉴스",
+   "title": "북중 정상, '국경 인프라·교역 확대' 강조…'비핵화·미북 대화' 언급 없어 - VOA 한국어 홈페이지",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9JMkYxOXExQThfTjhPSGRickh4NHRvUkF0MFRwRlJSTDJOdVJyMUMwQktCVWVCVFFIdmdSWjYteHZ4Qm1CSTZtelRWMC1RQUNM0gFTQVVfeXFMTTVaU0lGZWlabjhKUmdDdm9PQ1BScjM3cjk0UVkzbXpuaGx5eFVwdHdqTzdJRXdlZGhzRGx6dVJsU1Zua1duMVRXTUYyTFJUb3lNWTQ?oc=5",
+   "when": "Tue, 01 Dec 2026"
+  },
+  {
+   "source": "구글뉴스 한국",
+   "kind": "뉴스",
+   "title": "조희대 탄핵에 강경 대응 꺼내든 판사들, 다음 스텝은…전국 법원장 회의 ‘주목’ - 경향신문",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5MLTNUcDZLS05RaVdOdGhkeDNpcWg5V3dfTWwwTE9yN0xaLUtmUXZJa29iWmtVMmRqdXJpNEVKS2t3b1pjWkZxR2o1RUpOU1RyUDI5bEpoSlJsUdIBX0FVX3lxTE9oZUN0VmFSRFJYTlJqRXhncjBLbzRBN0NYTlNrWk9xVnRDTVdTTHgzS0RabXM4SnZNMXpLdjA4RlFNdWlhM2tuV2Jnb25wNkpZb0FkTUZmTGhzSy1LdWFN?oc=5",
+   "when": "Tue, 01 Dec 2026"
+  },
+  {
+   "source": "구글뉴스 한국",
+   "kind": "뉴스",
+   "title": "내란 단죄, 왜 더딘가…계엄 2년 지나도 확정판결 0건 - 한겨레",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB1cGZTMnlxUjktZ0dveHFtbmxLeTdVRzVzdC1TdzU5aVQxd3BRbnRBazMtRVlaM0h1THlHZnpUSWhJemVwSUZnb0VMbHZYT05LU18zVHJhazM5MmwzbmRLSXFNMXE1T2RCTkdseUotT2Jadw?oc=5",
+   "when": "Tue, 01 Dec 2026"
+  },
+  {
+   "source": "구글뉴스 한국",
+   "kind": "뉴스",
+   "title": "'출범 임박' 조작기소 특검...이임성 \"진상규명까지가 역할\" - YTN",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9zOXRGV2NqWm5idUllQVNWZmpSbkhkbDhEV2FhQVhnUkNkMHJZdzRMcXVMSTJXLXR6YUg2M084SDFKamduTU1BN1pjS1RESUZkbE9raGVNV3kyTjFnT3c?oc=5",
+   "when": "Tue, 01 Dec 2026"
+  },
+  {
+   "source": "구글뉴스 한국",
+   "kind": "뉴스",
+   "title": "[12·3 내란 2년]내란 청산과 개혁 빨아들이는 ‘공소취소’···대통령이 최대 걸림돌 됐다 - 경향신문",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1hdDdfMzhfY05Wb05pN0JvNGhNbHFLWDRSRHE1WlR2MEhPYno2UDZXenhfMFBoV2UyYmNZSS1NaW5CQ3gwNHFPck9zOFFXTDlrS1pRUlF1STV5QdIBX0FVX3lxTFBfZnhQbmN2T2E2TFpybnpBQjZaNG04Zlc4T2VBSDFybkUxWFRBVVBuR2xrVTdUQmhRa1YzbUFWQ0xZMUFSNTh6T0RQNmhlREtIM2FfUEMtcDllZm4wMUhv?oc=5",
+   "when": "Tue, 01 Dec 2026"
+  },
+  {
+   "source": "구글뉴스 한국",
+   "kind": "뉴스",
+   "title": "유시민 \"이 대통령, 尹 닮아가…최민희 징계, 與 망해가는 증상\" - 연합뉴스TV",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1fWnRwOEZhTEhLX3FqVHlhbjYyVW5oTFdNb0o3RVVhaVlMdGNrT0QxdFFOM2pSU1RHai1yczd5SW1zN0hLejJ6NlZfclRfaXBKMmg2bnFnX1lCaWdCdmFvaVJKWDVnRFE?oc=5",
+   "when": "Tue, 01 Dec 2026"
+  },
+  {
+   "source": "구글뉴스 한국",
+   "kind": "뉴스",
+   "title": "‘교회 자금 102억 불법 기부’ 전광훈, 구속영장 기각 - 한겨레",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Xc0pscV9vZjFJTDcxbWs1NmFFZGJtMzlIVjdZNU0wanBTR1RDSUQybFRvbFc3SXJnVjlMU0lCVVY4ckdZUFVRbTNuQjFPMHYwcWk3Z1J2SWRaN1N5YVNQT3Iycng3dUJRakR1dFZxTkZXQQ?oc=5",
+   "when": "Tue, 01 Dec 2026"
+  },
+  {
+   "source": "구글뉴스 한국",
+   "kind": "뉴스",
+   "title": "흉기 피습 세종시 중학교 교직원 끝내 사망 - 연합뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA2YUpJM3loaHNIMDllbDl1ZlY1YWF2WjBYMm5FR1lBNl9LSXg5XzQtOHVmSkctQlRVWnNQNVFaWDlvNDVkMEtRVHlycmNDREtaLWtOLTNKbDVBeW_SAWBBVV95cUxOaGdHQ3BFN3Rwb3NGV2lfdnFnQjBibC1WMHNMVXFGSXlJWXlZWGtseDVOZUp1TDE0Z2VFWF9DWmhkcGV0RlRYUm5kbXJEVHcxdVZGMEZlaVZRV2hib3N2N3k?oc=5",
+   "when": "Mon, 30 Nov 2026"
+  },
+  {
+   "source": "구글뉴스 한국",
+   "kind": "뉴스",
+   "title": "[속보]대전 흉기 살인 피의자 “금품 노리고 범행” - 경향신문",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzd3JXMjVBYi1ROFlsSFRGcnVHRTAyeWtZQktzY3hWclNpMS1hVWMybkxCc3ZsZFJVSHlObE9wMTBSZXFTTmhMNE5rZ19SSDA3SVhUM3ZFWTUtd9IBX0FVX3lxTE1adkFKS3R0RHE3anlZak13VjVCNVZpUzFncnh6aHRpQ05vS0U1YnpPYkNLd2dCekRDSlJOM2tSV2RkNjlVaUVFN1J6THREUUVQVWdMbEo3ZEJTUlo2bnVR?oc=5",
+   "when": "Tue, 01 Dec 2026"
+  },
+  {
+   "source": "구글뉴스 한국",
+   "kind": "뉴스",
+   "title": "李 “고금리 파장 최소화” 생활비 부담 완화 주문 - 동아일보",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1wZEtDZU5Eb1VtbG9sSDV2X0Joc3E2ZWZ3OENralROQjFvRGdRRlhQcENVRVFGaDNUdWMwcTRZeU9ZeG9fbzg1UEg5d1NBYTZ5ZVpkRUdoR2tmWUtLVVU1NFBaYkVDeFdPNUlQTHdaelB2SGtyb1I40gFmQVVfeXFMUDItcllwYkl5b2xKVUtmVnM3Z0NSOUZsbXZPdDFvY2Nxc2RiQWl6T0xmd1NjZXk5OEttdnRTam5TSzRKajhzbDZ1ODk4WTNjUnBsdTg1TFZJeUFGNGl1Q3BWMG50VTJR?oc=5",
+   "when": "Tue, 01 Dec 2026"
+  },
+  {
+   "source": "구글뉴스 한국",
+   "kind": "뉴스",
+   "title": "러, 우크라 대낮 대규모 공습… 키이우 5명 사망·교량 피격 - 뉴스1",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1XMzVNcFY5amNMa050QmVXMElUSmhRaUVLNE5zZURuVFI0YnBPRjl5YUk0T21yN09LUU95cXdVQW1FNFFDTFJfbHdkOWpob18yLV9J?oc=5",
+   "when": "Tue, 01 Dec 2026"
+  },
+  {
+   "source": "구글뉴스 한국",
+   "kind": "뉴스",
+   "title": "이스라엘 아이젠코트, 트럼프 대통령과 통화…네타냐후 축출 '박차' [이상은의 워싱턴나우] - 한국경제",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE90Tkk3b2M1eXdKbjNoV2E2c0l6aDQ1TTFkbFRuZHpwcmdBdTYxZUQtem1pV3pCS0YtcWRDeDhObk9CM2xjV2FGRmoxbjhEOGhvYmZkaDBZTVFHQQ?oc=5",
+   "when": "Tue, 01 Dec 2026"
+  },
+  {
+   "source": "구글뉴스 한국",
+   "kind": "뉴스",
+   "title": "이란 협상단장 \"우리가 석유 수출 못 하면 아무도 못 해\" - 연합뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9sQnZqdWpjbDlPb0FmS3prSTllM0xUUzZRb0REX3I5Z3dMTU0tRVFVWFU4UVhqa29Fcjc0dHNSSEZBSTFZU0k4blJ4bUJfbUozcU5KRUZiRHVFcmvSAWBBVV95cUxOMjlSWmN2UlBBSXdjZ1N6eEZFeWxwY19jZ2hQeXJ1ODh1MDNrUUVjWE9FdWV6UmFQZFk1R3JOanhyOE5zMkNvWC1jbXlVVjBPdzJiQjVDOFZwa1ltcmVYU0E?oc=5",
+   "when": "Tue, 01 Dec 2026"
+  },
+  {
+   "source": "구글뉴스 한국",
+   "kind": "뉴스",
+   "title": "교전으로 콩고 에볼라 확산 차단 노력 차질…사망자 6천 명 넘어 - VOA 한국어 홈페이지",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Rb2dtbmVRVFcxNlVjRWRKM0kyVm1xa25JZmJRYWNDN3RFOVhRbjNUTThVdkZyWFNhMGhURnk4ZHRCLW14QU1OVmN5bExibkdnWTdZQjM4dU1hZDJVckxUbzVGTnlNUnVvcFHSAWxBVV95cUxOMnc2V0tDMFRFUUZ4ZkI2TVRCTXIwMzV0d3pJOWgzelZTMzJfSExUeG9zWVFtQzBoZEJiOFhkeG8xVXFFeW41WXcyOWh2bk1NRXVMV21fVmFPcHBSa3NlclVTSm9uQk1LcUFvWnE?oc=5",
+   "when": "Tue, 01 Dec 2026"
+  },
+  {
+   "source": "구글뉴스 한국",
+   "kind": "뉴스",
+   "title": "김민석, '국민배당' 거듭 제기‥\"반도체 초과세수에 국민 기여\" - MBC 뉴스",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8wUHNuNHE1YTJEM19ndG9ndjZzM25fVVVvdi16OVJEY2hXYkZoRXp2OHlnQk9BdEFJTXBjMkVkVWZLWGxOWVEyaE5vUTQ5dmpqblpZd1hmNTZwOXVHUFY0VDZTcGhKUl9GZFdvNm1zZ3RNS2hPOWdoWNIBeEFVX3lxTE5YcmlKMlQtQnpYZGtUaUNnY0FpUFl1dEUwY25aaHNvV3lBYkM0TGdvQ085NGlTUDRZMmJfa19UblJ1b2FYaE1EWklyWkZnWHdEUkc5NnhOZHN5R3pKTkwxTUJmZ2dabFdZazN4UnVDZnVDcGd0U2o1LQ?oc=5",
+   "when": "Mon, 30 Nov 2026"
+  },
+  {
+   "source": "BBC 월드",
+   "kind": "뉴스",
+   "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+   "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+   "when": "Tue, 01 Dec 2026"
+  },
+  {
+   "source": "BBC 월드",
+   "kind": "뉴스",
+   "title": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
+   "url": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss",
+   "when": "Tue, 01 Dec 2026"
+  },
+  {
+   "source": "BBC 월드",
+   "kind": "뉴스",
+   "title": "Spain's vote-winner vows to govern but not cling to power at all costs",
+   "url": "https://www.bbc.co.uk/news/articles/cm1ew48pzg1jo?at_medium=RSS&at_campaign=rss",
+   "when": "Tue, 01 Dec 2026"
+  },
+  {
+   "source": "BBC 월드",
+   "kind": "뉴스",
+   "title": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
+   "url": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss",
+   "when": "Tue, 01 Dec 2026"
+  },
+  {
+   "source": "BBC 월드",
+   "kind": "뉴스",
+   "title": "Mass trial of more than 560 alleged gang members begins in El Salvador",
+   "url": "https://www.bbc.co.uk/news/articles/cmn50lx161g2o?at_medium=RSS&at_campaign=rss",
+   "when": "Tue, 01 Dec 2026"
+  },
+  {
+   "source": "BBC 월드",
+   "kind": "뉴스",
+   "title": "More than 220 migrants die after boat capsizes off Mauritania, official says",
+   "url": "https://www.bbc.co.uk/news/articles/cqkg7d1z4yv1o?at_medium=RSS&at_campaign=rss",
+   "when": "Tue, 01 Dec 2026"
+  },
+  {
+   "source": "BBC 월드",
+   "kind": "뉴스",
+   "title": "New Ghana banknote to be changed after complaints it featured wrong sister",
+   "url": "https://www.bbc.co.uk/news/articles/cm62pd9ey59zo?at_medium=RSS&at_campaign=rss",
+   "when": "Tue, 01 Dec 2026"
+  },
+  {
+   "source": "BBC 월드",
+   "kind": "뉴스",
+   "title": "Ex-president Duterte defence dismiss death squad accusations as 'folklore'",
+   "url": "https://www.bbc.co.uk/news/articles/ckjwjy312ql3o?at_medium=RSS&at_campaign=rss",
+   "when": "Tue, 01 Dec 2026"
+  },
+  {
+   "source": "BBC 월드",
+   "kind": "뉴스",
+   "title": "China's Xi vows 'firm support' to Kim on first day of North Korean leader's state visit",
+   "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+   "when": "Tue, 01 Dec 2026"
+  },
+  {
+   "source": "BBC 월드",
+   "kind": "뉴스",
+   "title": "UN tells BBC it's ending support for third country migrants deported from US to Cameroon",
+   "url": "https://www.bbc.co.uk/news/articles/crgqxz05zz1jo?at_medium=RSS&at_campaign=rss",
+   "when": "Tue, 01 Dec 2026"
+  },
+  {
+   "source": "BBC 월드",
+   "kind": "뉴스",
+   "title": "Modi government's bills to expand parliament clear first hurdle",
+   "url": "https://www.bbc.co.uk/news/articles/cmd91k1k1x98o?at_medium=RSS&at_campaign=rss",
+   "when": "Tue, 01 Dec 2026"
+  },
+  {
+   "source": "BBC 월드",
+   "kind": "뉴스",
+   "title": "French mother sentenced to 16 years for role as IS propagandist",
+   "url": "https://www.bbc.co.uk/news/articles/cj04wgw4z6zno?at_medium=RSS&at_campaign=rss",
+   "when": "Tue, 01 Dec 2026"
+  },
+  {
+   "source": "BBC 월드",
+   "kind": "뉴스",
+   "title": "Russia strikes key Ukrainian bridge in major daytime attack",
+   "url": "https://www.bbc.co.uk/news/articles/cxj0514zge6yo?at_medium=RSS&at_campaign=rss",
+   "when": "Tue, 01 Dec 2026"
+  },
+  {
+   "source": "BBC 월드",
+   "kind": "뉴스",
+   "title": "Ford to end car production in Germany after more than 100 years",
+   "url": "https://www.bbc.co.uk/news/articles/crly5z4ppvjko?at_medium=RSS&at_campaign=rss",
+   "when": "Tue, 01 Dec 2026"
+  },
+  {
+   "source": "BBC 월드",
+   "kind": "뉴스",
+   "title": "Anthropic says it has found potential flaws in encryption technology",
+   "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
+   "when": "Tue, 01 Dec 2026"
+  },
+  {
+   "source": "Techmeme",
+   "kind": "기술",
+   "title": "Google unveils Favorites, combining Preferred Sources in Search and Follows in Discover, and starts showing clicks from Search AI features in Search Console (Sarah Perez/TechCrunch)",
+   "url": "https://www.techmeme.com/261201/p53#a261201p53",
+   "when": "Tue, 01 Dec 2026"
+  },
+  {
+   "source": "Techmeme",
+   "kind": "기술",
+   "title": "AWS plans to move its analytics portfolio onto open-source database DuckDB, starting with Amazon Athena, three months after acquiring DuckDB developer DuckLabs (Paul Sawers/The New Stack)",
+   "url": "https://www.techmeme.com/261201/p52#a261201p52",
+   "when": "Tue, 01 Dec 2026"
+  },
+  {
+   "source": "Techmeme",
+   "kind": "기술",
+   "title": "Marvell reports Q3 revenue up 52% YoY to $3.16B, in line with estimates, and forecasts Q4 revenue above the average estimate but below the highest (Dina Bass/Bloomberg)",
+   "url": "https://www.techmeme.com/261201/p51#a261201p51",
+   "when": "Tue, 01 Dec 2026"
+  },
+  {
+   "source": "Techmeme",
+   "kind": "기술",
+   "title": "Sources: Nvidia VP of Healthcare Kimberly Powell, who reportedly had an affair with Jensen Huang, is on leave and hasn't been active on Slack in recent weeks (Bloomberg)",
+   "url": "https://www.techmeme.com/261201/p50#a261201p50",
+   "when": "Tue, 01 Dec 2026"
+  },
+  {
+   "source": "Techmeme",
+   "kind": "기술",
+   "title": "Cerebras stock closes up 17.29% on Tuesday after the AI chipmaker announced a multiyear deal with Nvidia to speed up agentic work within AI systems (Caleigh Keating/CNBC)",
+   "url": "https://www.techmeme.com/261201/p49#a261201p49",
+   "when": "Tue, 01 Dec 2026"
+  },
+  {
+   "source": "Techmeme",
+   "kind": "기술",
+   "title": "Okta reports Q3 revenue up 12% YoY to $834M, above $816M est., and net income up 181% to $121M, but issues underwhelming guidance; OKTA falls 9%+ after hours (Samantha Subin/CNBC)",
+   "url": "https://www.techmeme.com/261201/p48#a261201p48",
+   "when": "Tue, 01 Dec 2026"
+  },
+  {
+   "source": "Techmeme",
+   "kind": "기술",
+   "title": "AWS launches Greenlight, an automated reasoning service that turns business rules into formal logic and blocks AI agents' actions that break them, in preview (Mark Sullivan/Fast Company)",
+   "url": "https://www.techmeme.com/261201/p47#a261201p47",
+   "when": "Tue, 01 Dec 2026"
+  },
+  {
+   "source": "Techmeme",
+   "kind": "기술",
+   "title": "Kernel, which builds cloud browser infrastructure to let AI agents navigate websites, maintain logins, and more, raised a $60M Series B at a $600M valuation (J.D. Capelouto/Semafor)",
+   "url": "https://www.techmeme.com/261201/p46#a261201p46",
+   "when": "Tue, 01 Dec 2026"
+  },
+  {
+   "source": "Techmeme",
+   "kind": "기술",
+   "title": "Secretary of State Marco Rubio says the possibility that Nvidia chips were diverted to China is a national security concern that should be investigated (Magdalena Del Valle/Bloomberg)",
+   "url": "https://www.techmeme.com/261201/p45#a261201p45",
+   "when": "Tue, 01 Dec 2026"
+  },
+  {
+   "source": "Techmeme",
+   "kind": "기술",
+   "title": "TerraFirma, which retrofits construction machines to make them semi-autonomous, raised a $290M Series B at a $2.9B valuation, months after a $100M Series A (Anna Tong/Forbes)",
+   "url": "https://www.techmeme.com/261201/p44#a261201p44",
+   "when": "Tue, 01 Dec 2026"
+  },
+  {
+   "source": "Techmeme",
+   "kind": "기술",
+   "title": "AWS says it has the \"world's largest fleet of Nvidia GPUs\", plans to add 2M more by the end of 2028, and is installing an AI chip every 14 seconds (Georgia Butler/DatacenterDynamics)",
+   "url": "https://www.techmeme.com/261201/p43#a261201p43",
+   "when": "Tue, 01 Dec 2026"
+  },
+  {
+   "source": "Techmeme",
+   "kind": "기술",
+   "title": "How Anthropic's chaotic rollout of lattice findings fueled panic: it sent academics a draft, didn't show up at MIT to explain, and published two weeks later (Chris Stokel-Walker/Fast Company)",
+   "url": "https://www.techmeme.com/261201/p42#a261201p42",
+   "when": "Tue, 01 Dec 2026"
+  },
+  {
+   "source": "Techmeme",
+   "kind": "기술",
+   "title": "Trump praises Jensen Huang's testimony, says \"he'll be questioned for a few days\" and \"assuming everything's OK\" he should be allowed to \"get back to business\" (Bloomberg)",
+   "url": "https://www.techmeme.com/261201/p41#a261201p41",
+   "when": "Tue, 01 Dec 2026"
+  },
+  {
+   "source": "Techmeme",
+   "kind": "기술",
+   "title": "Sources: OpenAI is on track to burn $45B in cash this year, up ~80% from projections, and $40B in 2027; it expects $35B in 2026 revenue, up 16% from projections (The Information)",
+   "url": "https://www.techmeme.com/261201/p40#a261201p40",
+   "when": "Tue, 01 Dec 2026"
+  },
+  {
+   "source": "Techmeme",
+   "kind": "기술",
+   "title": "Amazon releases Ergo, a 1.1T-parameter open-weight MoE model it says ranks first or second among open models in coding, at $1/1M input and $3/1M output tokens (Will Knight/Wired)",
+   "url": "https://www.techmeme.com/261201/p39#a261201p39",
+   "when": "Tue, 01 Dec 2026"
+  },
+  {
+   "source": "ProductHunt",
+   "kind": "신제품",
+   "title": "StandBy Mode Pro 2",
+   "url": "https://www.producthunt.com/products/standby-mode-pro",
+   "when": "2026-11-11"
+  },
+  {
+   "source": "ProductHunt",
+   "kind": "신제품",
+   "title": "Obvious",
+   "url": "https://www.producthunt.com/products/obvious",
+   "when": "2026-11-26"
+  },
+  {
+   "source": "ProductHunt",
+   "kind": "신제품",
+   "title": "VideoGen ChatGPT Plugin",
+   "url": "https://www.producthunt.com/products/videogen",
+   "when": "2026-11-25"
+  },
+  {
+   "source": "ProductHunt",
+   "kind": "신제품",
+   "title": "AWS Quick Docs, Sheets & Slides",
+   "url": "https://www.producthunt.com/products/aws-quick-docs-sheets-slides",
+   "when": "2026-11-30"
+  },
+  {
+   "source": "ProductHunt",
+   "kind": "신제품",
+   "title": "returnmd",
+   "url": "https://www.producthunt.com/products/returnmd",
+   "when": "2026-11-19"
+  },
+  {
+   "source": "ProductHunt",
+   "kind": "신제품",
+   "title": "keypaste",
+   "url": "https://www.producthunt.com/products/keypaste-2",
+   "when": "2026-11-19"
+  },
+  {
+   "source": "ProductHunt",
+   "kind": "신제품",
+   "title": "Mistral Clipstral",
+   "url": "https://www.producthunt.com/products/mistral-7b",
+   "when": "2026-11-30"
+  },
+  {
+   "source": "ProductHunt",
+   "kind": "신제품",
+   "title": "Dear Santa",
+   "url": "https://www.producthunt.com/products/dear-santa-2",
+   "when": "2026-11-20"
+  },
+  {
+   "source": "ProductHunt",
+   "kind": "신제품",
+   "title": "One",
+   "url": "https://www.producthunt.com/products/one-11",
+   "when": "2026-11-23"
+  },
+  {
+   "source": "ProductHunt",
+   "kind": "신제품",
+   "title": "Bare Page",
+   "url": "https://www.producthunt.com/products/bare-page",
+   "when": "2026-11-30"
+  },
+  {
+   "source": "ProductHunt",
+   "kind": "신제품",
+   "title": "Arcangel",
+   "url": "https://www.producthunt.com/products/arcangel-ai",
+   "when": "2026-11-18"
+  },
+  {
+   "source": "ProductHunt",
+   "kind": "신제품",
+   "title": "Besydr",
+   "url": "https://www.producthunt.com/products/besydr",
+   "when": "2026-11-30"
+  },
+  {
+   "source": "ProductHunt",
+   "kind": "신제품",
+   "title": "RELAI Agent Eval Loop",
+   "url": "https://www.producthunt.com/products/relai-agent-eval-loop",
+   "when": "2026-11-20"
+  },
+  {
+   "source": "ProductHunt",
+   "kind": "신제품",
+   "title": "Reckon",
+   "url": "https://www.producthunt.com/products/reckon-2",
+   "when": "2026-11-30"
+  },
+  {
+   "source": "ProductHunt",
+   "kind": "신제품",
+   "title": "Inba : Slack for Agents & Humans",
+   "url": "https://www.producthunt.com/products/inba",
+   "when": "2026-11-30"
+  },
+  {
+   "source": "4chan /g/",
+   "kind": "커뮤니티",
+   "title": "ITS HAPPENING!!!!!!!",
+   "url": "https://boards.4chan.org/g/thread/110469555",
+   "when": "",
+   "score": 300
+  },
+  {
+   "source": "4chan /g/",
+   "kind": "커뮤니티",
+   "title": "IT'S HAPPENING https://youtu.be/jRkKZS_evSM",
+   "url": "https://boards.4chan.org/g/thread/110412075",
+   "when": "",
+   "score": 277
+  },
+  {
+   "source": "4chan /g/",
+   "kind": "커뮤니티",
+   "title": "4chan X(T) + Stylechan / Kurobaex + Chance + Clover Updates",
+   "url": "https://boards.4chan.org/g/thread/110418709",
+   "when": "",
+   "score": 275
+  },
+  {
+   "source": "4chan /g/",
+   "kind": "커뮤니티",
+   "title": "Desktop Thread",
+   "url": "https://boards.4chan.org/g/thread/110426232",
+   "when": "",
+   "score": 260
+  },
+  {
+   "source": "4chan /g/",
+   "kind": "커뮤니티",
+   "title": "Claude silently sabotages projects?",
+   "url": "https://boards.4chan.org/g/thread/110449666",
+   "when": "",
+   "score": 257
+  },
+  {
+   "source": "4chan /g/",
+   "kind": "커뮤니티",
+   "title": "So with Universal Basic Neetcome on the horizon, what are your plans?",
+   "url": "https://boards.4chan.org/g/thread/110468174",
+   "when": "",
+   "score": 185
+  },
+  {
+   "source": "4chan /g/",
+   "kind": "커뮤니티",
+   "title": "Are your folders malebrained or fembrained?",
+   "url": "https://boards.4chan.org/g/thread/110463792",
+   "when": "",
+   "score": 153
+  },
+  {
+   "source": "4chan /g/",
+   "kind": "커뮤니티",
+   "title": "Do people still consider laptops to be lesser or not \"real\" computers or has that stigma gone away?",
+   "url": "https://boards.4chan.org/g/thread/110458673",
+   "when": "",
+   "score": 142
+  },
+  {
+   "source": "4chan /g/",
+   "kind": "커뮤니티",
+   "title": ">poor security >ancient desktop environment that's technologically 10+ years behind everyone >dev team had to slow down ",
+   "url": "https://boards.4chan.org/g/thread/110473797",
+   "when": "",
+   "score": 141
+  },
+  {
+   "source": "4chan /g/",
+   "kind": "커뮤니티",
+   "title": "The GTA VI leak proved AI shills wrong",
+   "url": "https://boards.4chan.org/g/thread/110467244",
+   "when": "",
+   "score": 132
+  },
+  {
+   "source": "4chan /g/",
+   "kind": "커뮤니티",
+   "title": "google's sending your dick pics to the government like its north korea in 2026",
+   "url": "https://boards.4chan.org/g/thread/110476527",
+   "when": "",
+   "score": 130
+  },
+  {
+   "source": "4chan /g/",
+   "kind": "커뮤니티",
+   "title": "Android-bros... I think she got us...",
+   "url": "https://boards.4chan.org/g/thread/110460165",
+   "when": "",
+   "score": 129
+  },
+  {
+   "source": "4chan /biz/",
+   "kind": "커뮤니티",
+   "title": "LMAO You know you’re poor as FUCK when you get called poor on reddit. Lmao what a loser.",
+   "url": "https://boards.4chan.org/biz/thread/62986510",
+   "when": "",
+   "score": 94
+  },
+  {
+   "source": "4chan /biz/",
+   "kind": "커뮤니티",
+   "title": "Monero",
+   "url": "https://boards.4chan.org/biz/thread/62967867",
+   "when": "",
+   "score": 91
+  },
+  {
+   "source": "4chan /biz/",
+   "kind": "커뮤니티",
+   "title": "Trump Family crypto project just rugged",
+   "url": "https://boards.4chan.org/biz/thread/62984069",
+   "when": "",
+   "score": 89
+  },
+  {
+   "source": "4chan /biz/",
+   "kind": "커뮤니티",
+   "title": "Is S their worth it or can I live a A or B tier life and still make it.",
+   "url": "https://boards.4chan.org/biz/thread/62986776",
+   "when": "",
+   "score": 77
+  },
+  {
+   "source": "4chan /biz/",
+   "kind": "커뮤니티",
+   "title": "What do you even do during retirement?",
+   "url": "https://boards.4chan.org/biz/thread/62992868",
+   "when": "",
+   "score": 70
+  },
+  {
+   "source": "4chan /biz/",
+   "kind": "커뮤니티",
+   "title": "Is this bullish for Smith & Wesson?",
+   "url": "https://boards.4chan.org/biz/thread/62996530",
+   "when": "",
+   "score": 67
+  },
+  {
+   "source": "4chan /biz/",
+   "kind": "커뮤니티",
+   "title": "How does one compete against a married man in the market?",
+   "url": "https://boards.4chan.org/biz/thread/62988198",
+   "when": "",
+   "score": 66
+  },
+  {
+   "source": "4chan /biz/",
+   "kind": "커뮤니티",
+   "title": "thoughts on ubi and end of poverty thanks to ai automation?",
+   "url": "https://boards.4chan.org/biz/thread/62988810",
+   "when": "",
+   "score": 64
+  },
+  {
+   "source": "4chan /biz/",
+   "kind": "커뮤니티",
+   "title": "NP = P",
+   "url": "https://boards.4chan.org/biz/thread/62984690",
+   "when": "",
+   "score": 64
+  },
+  {
+   "source": "4chan /biz/",
+   "kind": "커뮤니티",
+   "title": "Day 502 of Trump posting till his memecoin reaches $70",
+   "url": "https://boards.4chan.org/biz/thread/62977131",
+   "when": "",
+   "score": 64
+  },
+  {
+   "source": "4chan /biz/",
+   "kind": "커뮤니티",
+   "title": "HAPPENING: Cryptography Incident Review Group about to release a statement",
+   "url": "https://boards.4chan.org/biz/thread/62987879",
+   "when": "",
+   "score": 60
+  },
+  {
+   "source": "4chan /biz/",
+   "kind": "커뮤니티",
+   "title": "i'm nigmaxxing and it's working",
+   "url": "https://boards.4chan.org/biz/thread/62991031",
+   "when": "",
+   "score": 57
+  },
+  {
+   "source": "4chan /v/",
+   "kind": "커뮤니티",
+   "title": "Oh no",
+   "url": "https://boards.4chan.org/v/thread/752879007",
+   "when": "",
+   "score": 556
+  },
+  {
+   "source": "4chan /v/",
+   "kind": "커뮤니티",
+   "title": "When did you grow out of weeb games, /v/?",
+   "url": "https://boards.4chan.org/v/thread/752888335",
+   "when": "",
+   "score": 536
+  },
+  {
+   "source": "4chan /v/",
+   "kind": "커뮤니티",
+   "title": "Attack on Titan 3 demo is out https://www.gematsu.com/2026/11/att ack-on-titan-3-demo-launches-decemb er-1",
+   "url": "https://boards.4chan.org/v/thread/752866852",
+   "when": "",
+   "score": 507
+  },
+  {
+   "source": "4chan /v/",
+   "kind": "커뮤니티",
+   "title": "recomps and vibeslop (project managers and seething lilith)",
+   "url": "https://boards.4chan.org/v/thread/752834657",
+   "when": "",
+   "score": 490
+  },
+  {
+   "source": "4chan /v/",
+   "kind": "커뮤니티",
+   "title": "So, did you buy the Winx game? Is it actually good?",
+   "url": "https://boards.4chan.org/v/thread/752831363",
+   "when": "",
+   "score": 477
+  },
+  {
+   "source": "4chan /v/",
+   "kind": "커뮤니티",
+   "title": "Why isn’t rape in dark fantasy games? Part II",
+   "url": "https://boards.4chan.org/v/thread/752866526",
+   "when": "",
+   "score": 475
+  },
+  {
+   "source": "4chan /v/",
+   "kind": "커뮤니티",
+   "title": "Persona 6",
+   "url": "https://boards.4chan.org/v/thread/752817052",
+   "when": "",
+   "score": 473
+  },
+  {
+   "source": "4chan /v/",
+   "kind": "커뮤니티",
+   "title": ">mass wipe negative reviews including legitimate ones >don't touch any of the fake 10s >don't touch the other games that",
+   "url": "https://boards.4chan.org/v/thread/752846587",
+   "when": "",
+   "score": 450
+  },
+  {
+   "source": "4chan /v/",
+   "kind": "커뮤니티",
+   "title": "Zelda Girls",
+   "url": "https://boards.4chan.org/v/thread/752813852",
+   "when": "",
+   "score": 414
+  },
+  {
+   "source": "4chan /v/",
+   "kind": "커뮤니티",
+   "title": "But seriously, what quirky Earthbound-inspired RPGs about depression are out there, anyway?",
+   "url": "https://boards.4chan.org/v/thread/752857687",
+   "when": "",
+   "score": 413
+  },
+  {
+   "source": "4chan /v/",
+   "kind": "커뮤니티",
+   "title": "Yeah I'm thinking KINO",
+   "url": "https://boards.4chan.org/v/thread/752823071",
+   "when": "",
+   "score": 405
+  },
+  {
+   "source": "4chan /v/",
+   "kind": "커뮤니티",
+   "title": "Deadlock",
+   "url": "https://boards.4chan.org/v/thread/752843593",
+   "when": "",
+   "score": 394
+  },
+  {
+   "source": "Lemmy technology",
+   "kind": "커뮤니티",
+   "title": "Phew! AI hasn’t broken encryption and thrown the world into chaos",
+   "url": "https://www.theregister.com/security/2026/12/01/phew-ai-hasnt-broken-encryption-and-thrown-the-world-into-chaos/5313561",
+   "when": "2026-12-01",
+   "score": 126
+  },
+  {
+   "source": "Lemmy technology",
+   "kind": "커뮤니티",
+   "title": "New Google Authenticator update locks iOS 27 users out of accounts",
+   "url": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/",
+   "when": "2026-12-01",
+   "score": 119
+  },
+  {
+   "source": "Lemmy technology",
+   "kind": "커뮤니티",
+   "title": "Megaspeed records reveal $13 billion in Nvidia deals with Alibaba unit, Inspur-linked supplier",
+   "url": "https://www.reuters.com/world/china/megaspeed-records-reveal-13-billion-nvidia-deals-with-alibaba-unit-inspur-linked-2026-12-01/",
+   "when": "2026-12-01",
+   "score": 82
+  },
+  {
+   "source": "Lemmy technology",
+   "kind": "커뮤니티",
+   "title": "Nvidia debuts supercomputer for space data centers amid lawmakers' scrutiny of CEO",
+   "url": "https://www.reuters.com/business/media-telecom/nvidia-debuts-supercomputer-space-data-centers-amid-lawmakers-scrutiny-ceo-2026-12-01/",
+   "when": "2026-12-01",
+   "score": 47
+  },
+  {
+   "source": "Lemmy technology",
+   "kind": "커뮤니티",
+   "title": "Canada warns some public websites may go offline after detecting AI enabled cyber attack",
+   "url": "https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack",
+   "when": "2026-12-01",
+   "score": 46
+  },
+  {
+   "source": "Lemmy technology",
+   "kind": "커뮤니티",
+   "title": "GTA 6 and the Weaponization of Copyright",
+   "url": "https://blog.dera.page/posts/gta-6-weaponization-of-copyright/",
+   "when": "2026-12-01",
+   "score": 29
+  },
+  {
+   "source": "Lemmy technology",
+   "kind": "커뮤니티",
+   "title": "Alien Trilogy at 30: When Hollywood Met the DOS First-Person Shooter",
+   "url": "https://handheldhideout.neocities.org/articles/alien-trilogy-at-30-when-hollywood-met-the-dos-first-person-shooter",
+   "when": "2026-12-01",
+   "score": 16
+  },
+  {
+   "source": "Lemmy technology",
+   "kind": "커뮤니티",
+   "title": "Anthropic says it found a theoretical way to crack encryption that protects the internet",
+   "url": "https://mynorthwest.com/national/anthropic-says-it-found-a-theoretical-way-to-crack-encryption-that-protects-the-internet/4306380",
+   "when": "2026-12-01",
+   "score": -50
+  },
+  {
+   "source": "디시 실베",
+   "kind": "커뮤니티",
+   "title": "차라리 비밀연애로 남았으면 더 좋았을 것 같은 스타는?",
+   "url": "",
+   "when": ""
+  },
+  {
+   "source": "디시 실베",
+   "kind": "커뮤니티",
+   "title": "[싱갤] 요즘 처참히 망해가는 5대 취미.jpg",
+   "url": "",
+   "when": ""
+  },
+  {
+   "source": "디시 실베",
+   "kind": "커뮤니티",
+   "title": "[잡갤] 김연아 100명 있어도 안 부럽다는 중국..jpg",
+   "url": "",
+   "when": ""
+  },
+  {
+   "source": "디시 실베",
+   "kind": "커뮤니티",
+   "title": "[승갤] 샘웨방 신났네 ㅇㅅㅇ",
+   "url": "",
+   "when": ""
+  },
+  {
+   "source": "디시 실베",
+   "kind": "커뮤니티",
+   "title": "[치갤] 2팀 꼭 졌음 좋겠다",
+   "url": "",
+   "when": ""
+  },
+  {
+   "source": "디시 실베",
+   "kind": "커뮤니티",
+   "title": "[영갤] AI안경끼고 벌써부터 외국인과 모국어로 대화가능 제품 출시",
+   "url": "",
+   "when": ""
+  },
+  {
+   "source": "디시 실베",
+   "kind": "커뮤니티",
+   "title": "[싱갤] 싱글벙글 벌집 삼겹살을 주의해야 하는 이유",
+   "url": "",
+   "when": ""
+  },
+  {
+   "source": "디시 실베",
+   "kind": "커뮤니티",
+   "title": "[건갤] rg유니콘 만들다가 머리 부셔먹었는데 어카나요",
+   "url": "",
+   "when": ""
+  },
+  {
+   "source": "디시 실베",
+   "kind": "커뮤니티",
+   "title": "[컴갤] 컴 견적봐달라노",
+   "url": "",
+   "when": ""
+  },
+  {
+   "source": "디시 실베",
+   "kind": "커뮤니티",
+   "title": "[치갤] 6팀과 스크림 안하겠다는 마린 최신 근황 ㄷㄷ",
+   "url": "",
+   "when": ""
+  },
+  {
+   "source": "디시 실베",
+   "kind": "커뮤니티",
+   "title": "[블갤] 똑같이 블루아카 5주년 얘기하는데ㅋㅋㅋㅋ",
+   "url": "",
+   "when": ""
+  },
+  {
+   "source": "디시 실베",
+   "kind": "커뮤니티",
+   "title": "[싱갤] 싱글벙글 GTA6가 불편하신분들",
+   "url": "",
+   "when": ""
+  },
+  {
+   "source": "디시 실베",
+   "kind": "커뮤니티",
+   "title": "[이갤] 모르는 여성 선로로 밀어버린 中 20대 남성… 日 충격",
+   "url": "",
+   "when": ""
+  },
+  {
+   "source": "디시 실베",
+   "kind": "커뮤니티",
+   "title": "[기갤] 오늘자 정희지 야외",
+   "url": "",
+   "when": ""
+  },
+  {
+   "source": "디시 실베",
+   "kind": "커뮤니티",
+   "title": "[싱갤] 싱글벙글 \"형, 이씨 좀 불러줘\"를 4글자로 하면?",
+   "url": "",
+   "when": ""
+  }
+ ],
+ "failed": [
+  "구글뉴스 세계: HTTPError HTTP Error 429: Too Many Requests",
+  "에펨코리아: HTTPError HTTP Error 430: Unknown",
+  "뽐뿌 인기: URLError <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>",
+  "레딧 전체: HTTPError HTTP Error 404: Not Found",
+  "레딧 무슨일이야: HTTPError HTTP Error 404: Not Found",
+  "레딧 세계뉴스: HTTPError HTTP Error 404: Not Found"
+ ]
+}
